@@ -1,0 +1,21 @@
+<xarray.Dataset> Size: 13kB
+Dimensions:            (driver: 60, team_season: 123)
+Coordinates:
+  * driver             (driver) <U3 720B 'AIT' 'ALB' 'ALO' ... 'VET' 'WEH' 'ZHO'
+  * team_season        (team_season) <U22 11kB 'Alfa Romeo Racing_2019' ... '...
+Data variables:
+    beta_dnf           float64 8B 0.9996
+    alpha              float64 8B 1.001
+    sigma_driver       float64 8B 1.001
+    sigma_team         float64 8B 1.0
+    Driver_Effect      (driver) float64 480B 1.0 1.0 1.001 ... 1.0 1.0 0.9999
+    TeamSeason_Effect  (team_season) float64 984B 0.9998 1.002 ... 0.9998 1.0
+    nu                 float64 8B 1.001
+    sigma              float64 8B 1.001
+Attributes:
+    created_at:                 2026-04-09T04:49:13.570201+00:00
+    arviz_version:              0.23.4
+    inference_library:          pymc
+    inference_library_version:  5.28.4
+    sampling_time:              26.69434356689453
+    tuning_steps:               1000

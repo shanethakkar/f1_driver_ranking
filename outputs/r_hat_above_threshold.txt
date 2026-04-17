@@ -1,0 +1,1 @@
+No parameters with r_hat > 1.05.

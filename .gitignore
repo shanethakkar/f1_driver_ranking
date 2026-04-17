@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Anaconda
+venv/
+
+# FastF1 cache — too large for GitHub
+data/raw/
+
+# Scripts folder
+scripts/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db

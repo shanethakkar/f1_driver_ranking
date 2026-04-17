@@ -1,0 +1,5 @@
+Holdout season: 2025
+Train seasons: up to 2024
+Model RMSE: 3.114320
+Naive RMSE (pred=0): 3.145518
+Model beats baseline: True
